@@ -1,6 +1,4 @@
-
-
- # 🏥 Project: Doctor Appointment Chatbot
+# 🏥 Project: Doctor Appointment Chatbot
 
 An intelligent **AI-powered chatbot** that helps patients book doctor appointments through natural language conversations.
 The system uses **Machine Learning (ML)** and **Natural Language Processing (NLP)** to understand user intent, extract key details, and schedule appointments seamlessly.
@@ -129,18 +127,3 @@ http://localhost:5000
 * SMS/Email appointment reminders
 * Integration with hospital management systems
 
----
-
-## 📄 License
-
-This project is open-source and available under the **MIT License**.
-
----
-
-If you want, I can also:
-
-* 🔥 Optimize this for **ATS-friendly resume points**
-* 🧾 Write a **project explanation for interviews**
-* 🌐 Customize it for **frontend-heavy / AI-heavy roles**
-
-Just tell me 👌
